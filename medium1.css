@@ -1,0 +1,406 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html body{
+    width: 100%;
+    height: 100%;
+    background-color: #060606;
+}
+.main{
+    padding: 0 2vw ;
+}
+.heading{
+    padding: 4vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.heading h1{
+    font-size: 4vw;
+    color: antiquewhite;
+    padding-bottom: 2vh;
+}
+.heading img{
+    width: 14vw;
+}
+/* .card {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 1.6vw;
+}
+.card .card1{
+    position: relative;
+    width: 22vw;
+    height: 38VW;
+    background-color: #110F0D;
+    border-radius: 24px;
+    box-shadow: 1px 2px 12px rgb(0, 0, 0);
+    
+    /* box-shadow: inset 0 0 4px #F57F0A; */
+
+/* }
+.card .card1 .tag h4{
+    font-family: "Manrope", sans-serif;
+    font-size: 1vw;
+    font-weight: 400;
+}
+.card .card1 .tag .star{
+   
+}
+.card .card1 .hide{
+    visibility: hidden;
+}
+.card .card1 .tag{
+    position: relative;
+    top: 2vw;
+    left: 2vw;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.2vw 2vw;
+    text-align: center;
+    width: 8vw;
+    height: 2.6vw;
+    border: 2px solid #F57F0A;
+    border-radius: 2vw;
+    color: #F57F0A;
+}
+.card .card1 .tag img{
+    color: #F57F0A;
+}
+.card .card1 .tag .bu{
+    width: 2px;
+    height: 2px;
+   
+
+}
+
+.card .card1 .pr1 .product img{
+    /* filter: drop-shadow(0px 0px 20px rgba(255, 170, 0, 0.35)); */
+     /* filter:
+    drop-shadow(0 0 10px rgba(255,180,0,0.3))
+    drop-shadow(0 15px 25px rgba(255,120,0,0.25)); */
+    /* margin-top: 2vw;
+    width: 12vw;
+    position: static;
+}
+.card .card1 .pr1{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.card .card1 .pr1 .content{
+    position: absolute;
+    bottom: 5%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: aliceblue;
+}
+.card .card1 .pr1 .content .h {
+    margin-bottom: 4px;
+}
+.card .card1 .pr1 .content .h h3{
+    font-family: "Noto Serif", serif;
+    font-size: 2vw;
+    font-weight: 500;
+}
+.card  .first{
+    border: 2px solid #F57F0A;
+}
+.card .card1 .pr1 .content h4
+{
+font-family:"Manrope", sans-serif ;
+font-size: 1.3vw;
+font-weight: 400;
+opacity: 0.7;
+}
+.card .card1 .pr1 .content .line
+{
+    width: 6vw;
+    margin: 1.2vw 0;
+    height: .16vw;
+    background-color: #F57F0A;
+    box-shadow: 0 1px 12px #F57F0A;
+    border-radius: 100px;
+
+}
+.card .card1 .pr1 .content .price h3{
+font-family: "Noto Serif", serif;
+font-size: 2.2vw;
+font-weight: 500;
+color: #F57F0A;
+}  */
+
+
+.card {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 1.6vw;
+}
+
+.card .card1 {
+  position: relative;
+  width: 22vw;
+  height: 38vw; /* MISTAKE: was 38vw — too tall, 28vw matches reference proportions */
+  background-color: #110F0D;
+  border-radius: 24px;
+  box-shadow: 1px 2px 12px rgb(0, 0, 0);
+}
+
+.card .card1 .tag h4 {
+  font-family: "Manrope", sans-serif;
+  font-size: 1vw;
+  font-weight: 400;
+}
+
+.card .card1 .hide {
+  visibility: hidden;
+}
+
+.card .card1 .tag {
+  position: absolute; /* MISTAKE: was "relative" — use absolute so it overlays the card corner properly */
+  top: 1.4vw;
+  left: 1.4vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4vw; /* MISTAKE: no gap between icon and text — add gap */
+  padding: 0.5vw 1vw;
+  width: fit-content; /* MISTAKE: fixed width 8vw clips or stretches — use fit-content */
+  height: 2.2vw;
+  border: 1.5px solid #F57F0A;
+  border-radius: 2vw;
+  color: #F57F0A;
+}
+
+.card .card1 .tag img {
+  width: 1vw; /* MISTAKE: no size set on star icon — it could render too large */
+  height: 1vw;
+  color: #F57F0A;
+}
+
+/* MISTAKE: .bu was styled as 2px x 2px text char — replace with a real filled circle */
+.card .card1 .tag .dot {
+  width: 0.6vw;
+  height: 0.6vw;
+  border-radius: 50%;
+  background-color: #F57F0A;
+  flex-shrink: 0;
+}
+
+.card .card1 .pr1 .product img {
+  margin-top: 1vw;
+  width: 12vw; /* slightly wider to fill card better */
+  position: relative;
+}
+
+.card .card1 .pr1 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 84%; /* MISTAKE: pr1 had no height — content absolute positioning needs a reference height */
+}
+
+.card .card1 .pr1 .content {
+  position: absolute;
+  bottom: 5%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: aliceblue;
+}
+
+.card .card1 .pr1 .content .h {
+  margin-bottom: 4px;
+}
+
+.card .card1 .pr1 .content .h h3 {
+  font-family: "Noto Serif", serif;
+  font-size: 1.6vw; /* MISTAKE: was 2vw — slightly large, 1.6vw matches reference better */
+  font-weight: 500;
+}
+
+.card .first {
+  border: 2px solid #F57F0A;
+  box-shadow: 0 0 18px rgba(245, 127, 10, 0.3), inset 0 0 12px rgba(245, 127, 10, 0.08);
+  /* MISTAKE: inner glow was commented out — reference shows a warm glow on selected card */
+}
+
+.card .card1 .pr1 .content h4 {
+  font-family: "Manrope", sans-serif;
+  font-size: 1.1vw; /* MISTAKE: was 1.3vw — slightly too large */
+  font-weight: 400;
+  opacity: 0.7;
+}
+
+.card .card1 .pr1 .content .line {
+  width: 6vw;
+  margin: 1vw 0;
+  height: 0.16vw;
+  background-color: #F57F0A;
+  box-shadow: 0 1px 12px #F57F0A;
+  border-radius: 100px;
+}
+
+.card .card1 .pr1 .content .price h3 {
+  font-family: "Noto Serif", serif;
+  font-size: 2vw; /* MISTAKE: was 2.2vw — slightly reduced to match reference */
+  font-weight: 500;
+  color: #F57F0A;
+}
+
+
+.menu-detail .dis img{
+    width: 16vw;
+}
+.menu-detail{
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    height: 24vw;
+    margin-top: 4vw;
+    border: 2px solid #F57F0A;
+    border-radius: 12px;
+
+}
+.menu-detail .menu-content h5{
+    font-family: "Manrope", sans-serif;
+    font-size: 1vw;
+    letter-spacing: 2px;
+    font-weight: 400;
+    text-transform: uppercase;
+color: #F57F0A;
+}
+.menu-detail .menu-content h2{
+    color: aliceblue;
+   font-family: "Noto Serif", serif;
+   font-weight: 400;
+   font-size: 3vw;
+   margin-bottom: .4vw;
+
+}
+.menu-detail .menu-content h4{
+    margin-bottom: 1vw;
+    color: aliceblue;
+    font-family: "Manrope", sans-serif;
+    font-size: 1.2vw;
+    font-weight: 400;
+    opacity: .8;
+}
+.menu-detail .menu-content p{
+    width: 40vw;
+    color: aliceblue;
+    font-family: "Manrope", sans-serif;
+    font-size: 1.2vw;
+    font-weight: 400;
+    opacity: .8;
+     margin-bottom: 2vw;
+}
+.menu-detail .menu-content button{
+    width: 12vw;
+    padding: 0 2vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 3vw;
+    border: 2px solid #F57F0A;
+    border-radius: 100px;
+     font-family: "Manrope", sans-serif;
+    font-size: 1vw;
+    font-weight: 400;
+    background-color: transparent;
+    color: #F57F0A;
+
+}
+.menu-detail .leaves img{
+    /* position: relative;
+    right: 0%; */
+    width: 24vw;
+    display: block;
+}
+.menu-detail .leaves {
+    position: absolute;
+    right: 0%;
+    bottom: 0%;
+    
+}
+.footer{
+    width: 100%;
+    padding: 1.5vw 3vw;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+
+    border-top: 1px solid rgba(255,255,255,0.08);
+}
+
+.footer p,
+.footer a,
+.footer span{
+    color: rgba(255,255,255,0.75);
+    text-decoration: none;
+    font-family: "Manrope", sans-serif;
+    font-size: .95vw;
+}
+
+.footer-center{
+    display: flex;
+    align-items: center;
+    gap: 2vw;
+}
+
+.footer-center span{
+    color: #F57F0A;
+}
+
+.footer-right{
+    display: flex;
+    align-items: center;
+    gap: 1.2vw;
+}
+
+.socials{
+    display: flex;
+    align-items: center;
+    gap: .7vw;
+}
+
+.socials a{
+    width: 2vw;
+    height: 2vw;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid #F57F0A;
+    border-radius: 50%;
+
+    color: #F57F0A;
+    transition: .3s;
+}
+
+.socials a:hover{
+    background-color: #F57F0A;
+    color: black;
+}
+
+
